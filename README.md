@@ -104,10 +104,9 @@ This project demonstrates the ability to:
 ---
 
 ## 🔗 Connect with Me
-
-- **LinkedIn:** (www.linkedin.com/in/awaliahftrr)
-- **GitHub:** [Your GitHub Profile URL]
-- **Tableau Public:** [Your Tableau Public Profile URL]
+- [LinkedIn](https://linkedin.com/in/awaliahftr)
+- [GitHub](https://github.com/awaliahftr)
+- [Tableau Public](https://public.tableau.com/app/profile/awaliah.fitri/vizzes)
 
 ---
 
