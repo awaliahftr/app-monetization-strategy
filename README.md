@@ -65,7 +65,7 @@
 app-monetization-strategy/
 │
 ├── notebooks/
-│ ├── 01_data_cleaning.ipynb # Data transformation (raw → clean) in the previous project
+│ ├── 01_data_cleaning.ipynb # (available in the messy-data-wrangling repository)
 │ ├── 02_statistical_analysis.ipynb # T-Test, Correlation, Descriptive Stats
 │ └── 03_business_recommendation.ipynb # Final recommendation & export
 │
