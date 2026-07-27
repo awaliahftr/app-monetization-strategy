@@ -8,7 +8,7 @@
 
 👉 **[View the Tableau Dashboard Here](https://public.tableau.com/views/Appmonetizationstrategy/Dashboard1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)**
 
-![Dashboard Preview](images/dashboard_preview.png)
+![Dashboard Preview](https://github.com/awaliahftr/app-monetization-strategy/blob/adcb6072090a54ceca44db6063330c030ca44438/Images/Dashboard_App_monetization_strategy.png)
 
 ---
 
@@ -105,7 +105,7 @@ This project demonstrates the ability to:
 
 ## 🔗 Connect with Me
 
-- **LinkedIn:** [www.linkedin.com/in/awaliahftrr]
+- **LinkedIn:** (www.linkedin.com/in/awaliahftrr)
 - **GitHub:** [Your GitHub Profile URL]
 - **Tableau Public:** [Your Tableau Public Profile URL]
 
