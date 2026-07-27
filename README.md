@@ -65,7 +65,7 @@
 app-monetization-strategy/
 │
 ├── notebooks/
-│ ├── 01_data_cleaning.ipynb # (available in the messy-data-wrangling repository)
+│ ├── 01_data_cleaning.ipynb # (available [here](https://github.com/awaliahftr/messy-data-wrangling/blob/main/notebooks/01_data_cleaning.ipynb))
 │ ├── 02_statistical_analysis.ipynb # T-Test, Correlation, Descriptive Stats
 │ └── 03_business_recommendation.ipynb # Final recommendation & export
 │
